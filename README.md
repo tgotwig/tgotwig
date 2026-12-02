@@ -8,32 +8,37 @@ Hellooo there! 👋 I'm a passioned programmer with background in **Bioinformati
   <summary>⚡️ Recent activities</summary>
 
   <!--RECENT_ACTIVITY:start-->
-1. ❗️ Opened issue [#2](https://github.com/tgotwig/terraform-provider-kutt/issues/2) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
-2. ❗️ Opened issue [#6789](https://github.com/opentofu/registry/issues/6789) in [opentofu/registry](https://github.com/opentofu/registry)<br>
-3. ❗️ Opened issue [#6788](https://github.com/opentofu/registry/issues/6788) in [opentofu/registry](https://github.com/opentofu/registry)<br>
-4. ❗️ Opened issue [#150](https://github.com/tgotwig/vidmerger/issues/150) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-5. 💬 Commented on [#147](https://github.com/tgotwig/vidmerger/pull/147#discussion_r4645570338) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-6. 💬 Commented on [#485430](https://github.com/microsoft/winget-pkgs/pull/485430#issuecomment-7053061903) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-7. 💪 Opened PR [#485430](undefined) in [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-8. 🔱 Forked [tgotwig/winget-pkgs](https://github.com/tgotwig/winget-pkgs) from [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs)<br>
-9. 💪 Opened PR [#149](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-10. ❌ Closed PR [#148](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-11. 💪 Opened PR [#148](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-12. 💪 Opened PR [#13](undefined) in [tgotwig/homebrew-vidmerger](https://github.com/tgotwig/homebrew-vidmerger)<br>
-13. 💪 Opened PR [#12](undefined) in [tgotwig/homebrew-linux-vidmerger](https://github.com/tgotwig/homebrew-linux-vidmerger)<br>
-14. 💬 Commented on [#147](https://github.com/tgotwig/vidmerger/pull/147#issuecomment-7046941494) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-15. 💬 Commented on [#147](https://github.com/tgotwig/vidmerger/pull/147#discussion_r4645490272) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-16. 💬 Commented on [#147](https://github.com/tgotwig/vidmerger/pull/147#issuecomment-7046518590) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-17. 💬 Commented on [#147](https://github.com/tgotwig/vidmerger/pull/147#discussion_r4645458072) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-18. 💪 Opened PR [#147](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-19. 💪 Opened PR [#146](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-20. 💬 Commented on [#144](https://github.com/tgotwig/vidmerger/pull/144#discussion_r4642219535) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-21. 💪 Opened PR [#144](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-22. 💬 Commented on [#142](https://github.com/tgotwig/vidmerger/pull/142#issuecomment-7038456506) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-23. ❌ Closed PR [#143](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-24. 💪 Opened PR [#143](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-25. 💪 Opened PR [#142](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-26. 💪 Opened PR [#141](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+1. 💬 Commented on [#3](https://github.com/tgotwig/terraform-provider-kutt/pull/3#discussion_r4752723038) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+2. 💬 Commented on [#3](https://github.com/tgotwig/terraform-provider-kutt/pull/3#discussion_r4752722543) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+3. 💬 Commented on [#161](https://github.com/tgotwig/vidmerger/pull/161#issuecomment-7320866133) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+4. 💪 Opened PR [#161](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+5. 💬 Commented on [#158](https://github.com/tgotwig/vidmerger/issues/158#issuecomment-7318841000) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+6. 💬 Commented on [#154](https://github.com/tgotwig/vidmerger/pull/154#discussion_r4754265020) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+7. ❗️ Opened issue [#158](https://github.com/tgotwig/vidmerger/issues/158) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+8. 💬 Commented on [#154](https://github.com/tgotwig/vidmerger/pull/154#discussion_r4754264578) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+9. 💪 Opened PR [#160](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+10. ❗️ Opened issue [#159](https://github.com/tgotwig/vidmerger/issues/159) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+11. ❗️ Opened issue [#157](https://github.com/tgotwig/vidmerger/issues/157) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+12. ✔️ Closed issue [#2](https://github.com/tgotwig/terraform-provider-kutt/issues/2) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+13. 💬 Commented on [#2](https://github.com/tgotwig/terraform-provider-kutt/issues/2#issuecomment-7314451732) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+14. 💬 Commented on [#156](https://github.com/tgotwig/vidmerger/pull/156#issuecomment-7312894360) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+15. ❗️ Opened issue [#155](https://github.com/tgotwig/vidmerger/issues/155) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+16. 💪 Opened PR [#156](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+17. 💬 Commented on [#154](https://github.com/tgotwig/vidmerger/pull/154#issuecomment-7311368143) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+18. 💪 Opened PR [#154](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+19. ✔️ Closed issue [#52](https://github.com/tgotwig/vidmerger/issues/52) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+20. 💬 Commented on [#3](https://github.com/tgotwig/terraform-provider-kutt/pull/3#discussion_r4752802330) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+21. 💪 Opened PR [#153](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+22. 💬 Commented on [#4](https://github.com/tgotwig/terraform-provider-kutt/pull/4#issuecomment-7309819099) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+23. 💪 Opened PR [#152](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
+24. 💬 Commented on [#3](https://github.com/tgotwig/terraform-provider-kutt/pull/3#issuecomment-7308120624) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+25. 💬 Commented on [#4](https://github.com/tgotwig/terraform-provider-kutt/pull/4#issuecomment-7308697049) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+26. 💪 Opened PR [#4](undefined) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+27. 💪 Opened PR [#3](undefined) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+28. ❗️ Opened issue [#2](https://github.com/tgotwig/terraform-provider-kutt/issues/2) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
+29. ❗️ Opened issue [#6789](https://github.com/opentofu/registry/issues/6789) in [opentofu/registry](https://github.com/opentofu/registry)<br>
+30. ❗️ Opened issue [#6788](https://github.com/opentofu/registry/issues/6788) in [opentofu/registry](https://github.com/opentofu/registry)<br>
+31. ❗️ Opened issue [#150](https://github.com/tgotwig/vidmerger/issues/150) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 <br>
