@@ -51,10 +51,6 @@ Hellooo there! 👋 I'm a passioned programmer with background in **Bioinformati
 41. 💬 Commented on [#154](https://github.com/tgotwig/vidmerger/pull/154#discussion_r4754265020) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 42. ❗️ Opened issue [#158](https://github.com/tgotwig/vidmerger/issues/158) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 43. 💬 Commented on [#154](https://github.com/tgotwig/vidmerger/pull/154#discussion_r4754264578) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-44. 💪 Opened PR [#160](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-45. ❗️ Opened issue [#159](https://github.com/tgotwig/vidmerger/issues/159) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-46. ❗️ Opened issue [#157](https://github.com/tgotwig/vidmerger/issues/157) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-47. ✔️ Closed issue [#2](https://github.com/tgotwig/terraform-provider-kutt/issues/2) in [tgotwig/terraform-provider-kutt](https://github.com/tgotwig/terraform-provider-kutt)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 <br>
