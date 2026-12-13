@@ -52,10 +52,6 @@ Hellooo there! 👋 I'm a passioned programmer with background in **Bioinformati
 42. 💬 Commented on [#164](https://github.com/tgotwig/vidmerger/pull/164#issuecomment-7493143945) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 43. ❌ Closed PR [#164](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 44. 💪 Opened PR [#167](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-45. 💬 Commented on [#43](https://github.com/tgotwig/vidmerger/issues/43#issuecomment-7436729105) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-46. 💪 Opened PR [#166](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-47. 💬 Commented on [#165](https://github.com/tgotwig/vidmerger/pull/165#issuecomment-7436416919) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-48. 💬 Commented on [#165](https://github.com/tgotwig/vidmerger/pull/165#discussion_r4810233722) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 <br>
