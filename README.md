@@ -39,11 +39,6 @@ Hellooo there! 👋 I'm a passioned programmer with background in **Bioinformati
 29. 💪 Opened PR [#178](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 30. 💪 Opened PR [#177](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 31. 💪 Opened PR [#176](undefined) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-32. 💬 Commented on [#173](https://github.com/tgotwig/vidmerger/pull/173#discussion_r4862891005) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-33. 💬 Commented on [#175](https://github.com/tgotwig/vidmerger/pull/175#discussion_r4865521025) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-34. 💬 Commented on [#175](https://github.com/tgotwig/vidmerger/pull/175#discussion_r4865521397) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-35. 💬 Commented on [#172](https://github.com/tgotwig/vidmerger/pull/172#discussion_r4862062983) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
-36. 💬 Commented on [#172](https://github.com/tgotwig/vidmerger/pull/172#discussion_r4861924813) in [tgotwig/vidmerger](https://github.com/tgotwig/vidmerger)<br>
 <!--RECENT_ACTIVITY:end-->
 </details>
 <br>
